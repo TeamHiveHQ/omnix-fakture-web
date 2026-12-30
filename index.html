@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OMNIX Fakture</title>
+<meta name="description" content="Android aplikacija za izdavanje faktura i vođenje KPO knjige za paušalce.">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: light dark; --text: #1d2330; --soft: #566074; --back: #ffffff; --line: #dde2ea; --link: #1565c0; }
+  @media (prefers-color-scheme: dark) { :root { --text: #eef1f6; --soft: #aab3c3; --back: #262b38; --line: #3a4254; --link: #64b5f6; } }
+  body { margin: 0; background: var(--back); color: var(--text); font: 17px/1.6 system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  header { display: flex; align-items: center; gap: 1rem; }
+  header img { width: 72px; height: 72px; }
+  h1 { font-size: 1.8rem; line-height: 1.2; margin: 0; }
+  h2 { font-size: 1.2rem; margin: 2.2rem 0 .4rem; }
+  p, ul { margin: .5rem 0; }
+  li { margin: .3rem 0; }
+  a { color: var(--link); }
+  .soft { color: var(--soft); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="ikona.svg" alt="">
+  <div>
+    <h1>OMNIX Fakture</h1>
+    <p class="soft">Android aplikacija za paušalce van sistema PDV-a</p>
+  </div>
+</header>
+
+<p>Izdaj fakturu sa telefona i u svakom trenutku vidi šta je poslato, šta je plaćeno i šta se čeka.</p>
+
+<h2>Šta aplikacija radi</h2>
+<ul>
+  <li>pravi fakture u PDF-u, na srpskom, engleskom i nemačkom</li>
+  <li>računa dinarski iznos po srednjem kursu NBS</li>
+  <li>beleži kada je faktura poslata i kada je plaćena</li>
+  <li>vodi KPO knjigu, pokazuje koliko je ostalo do limita i izvozi je u Excel</li>
+  <li>čuva kopiju na Google Drive-u korisnika, ako je korisnik uključi</li>
+</ul>
+
+<h2>Zašto traži pristup Google Drive-u</h2>
+<p>Da bi na Drive korisnika sačuvala kopiju podataka, izdate fakture i KPO, i vratila ih na nov telefon. Vidi samo fajlove koje je sama napravila. Bez Drive-a aplikacija radi normalno.</p>
+
+<footer>
+  <p><a href="privatnost.html">Pravila privatnosti</a></p>
+  <p>Kontakt: <a href="mailto:blaza29b@gmail.com">blaza29b@gmail.com</a></p>
+</footer>
+</main>
+</body>
+</html>

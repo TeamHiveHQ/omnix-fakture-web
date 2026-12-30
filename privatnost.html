@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pravila privatnosti – OMNIX Fakture</title>
+<meta name="description" content="Koje podatke koristi aplikacija OMNIX Fakture i gde se čuvaju.">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: light dark; --text: #1d2330; --soft: #566074; --back: #ffffff; --line: #dde2ea; --link: #1565c0; }
+  @media (prefers-color-scheme: dark) { :root { --text: #eef1f6; --soft: #aab3c3; --back: #262b38; --line: #3a4254; --link: #64b5f6; } }
+  body { margin: 0; background: var(--back); color: var(--text); font: 17px/1.6 system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  header { display: flex; align-items: center; gap: 1rem; }
+  header img { width: 72px; height: 72px; }
+  h1 { font-size: 1.8rem; line-height: 1.2; margin: 0; }
+  h2 { font-size: 1.2rem; margin: 2.2rem 0 .4rem; }
+  p, ul { margin: .5rem 0; }
+  li { margin: .3rem 0; }
+  a { color: var(--link); }
+  .soft { color: var(--soft); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Pravila privatnosti</h1>
+<p class="soft">OMNIX Fakture, Android aplikacija. Važi od 30.12.2026.</p>
+
+<p>Podaci koje upišeš ostaju u tvom telefonu i, ako uključiš kopiju, na tvom Google Drive-u. Mi nemamo server i ne dobijamo tvoje podatke.</p>
+
+<h2>Podaci u telefonu</h2>
+<p>Aplikacija čuva podatke o firmi, klijentima, fakturama i uplatama koje sam upišeš. Brisanjem aplikacije brišu se i ti podaci.</p>
+
+<h2>Google Drive</h2>
+<ul>
+  <li>Povezivanje je dobrovoljno i radi se tvojim Google nalogom. Lozinku ne vidimo.</li>
+  <li>Aplikacija traži samo dozvolu <code>drive.file</code>: vidi i menja isključivo fajlove koje je sama napravila. Ostatak Drive-a ne vidi.</li>
+  <li>Na Drive šalje kopiju podataka, izdate fakture u PDF-u i KPO u Excelu. Čita ih samo da bi osvežila kopiju ili vratila podatke na telefon.</li>
+  <li>Podatke sa Google naloga ne prodajemo, ne delimo ni sa kim i ne koristimo za reklame ni za obučavanje modela veštačke inteligencije.</li>
+</ul>
+<p>Korišćenje podataka dobijenih preko Google API-ja u skladu je sa <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, uključujući zahteve o ograničenom korišćenju (Limited Use).</p>
+
+<h2>Kada još koristi internet</h2>
+<ul>
+  <li><strong>Kurs evra:</strong> sa servisa kurs.resenje.org preuzima se srednji kurs NBS. Šalje se samo datum za koji se traži kurs.</li>
+  <li><strong>Prevod:</strong> tekst se prevodi u telefonu, uz Google ML Kit. Internet je potreban da se preuzme jezik. Google pri tome može da prikuplja tehničke podatke o radu ML Kit-a, prema <a href="https://developers.google.com/ml-kit/terms">svojim uslovima</a>.</li>
+</ul>
+<p>Fakturu klijentu šalješ sam, iz aplikacije koju izabereš, na primer iz Gmaila ili Vibera.</p>
+
+<h2>Kako da obrišeš podatke</h2>
+<ul>
+  <li>Kopiju obriši na svom Google Drive-u: folder „OMNIX Fakture – naziv firme“.</li>
+  <li>Pristup aplikacije ukini na <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+  <li>Podatke iz telefona briše uklanjanje aplikacije.</li>
+</ul>
+
+<h2 lang="en">In English</h2>
+<p lang="en">OMNIX Fakture is an Android invoicing app. All data stays on the user’s phone and, if the user connects it, in the user’s own Google Drive. We run no server and receive no user data. The app requests only the <code>drive.file</code> scope, so it can access only the files it created: a data backup, issued invoices and the income ledger. Google user data is not sold, shared, or used for advertising or for training AI models. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+<footer>
+  <p>Pitanja: <a href="mailto:blaza29b@gmail.com">blaza29b@gmail.com</a></p>
+  <p><a href="./">OMNIX Fakture</a></p>
+</footer>
+</main>
+</body>
+</html>
